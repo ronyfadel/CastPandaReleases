@@ -3,6 +3,14 @@
     <channel>
         <title>CastPanda</title>
         <item>
+            <title>1.0.11</title>
+            <pubDate>Sat, 28 Nov 2026 23:48:09 +0000</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.0.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/ronyfadel/CastPandaReleases/releases/download/v1.0.11/CastPanda.dmg" sparkle:edSignature="7a1IoQ9O7DItG3ieqkdMA4cLWl2I1zl6ZqZKIhQxanbGNIYK6KldfhFmD2zl1Hh0Arsm/DQJnb0ECm4FSpEABA==" length="34775002"/>
+        </item>
+        <item>
             <title>1.0.10</title>
             <pubDate>Sun, 22 Nov 2026 23:42:03 +0000</pubDate>
             <sparkle:version>18</sparkle:version>
